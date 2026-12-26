@@ -16,7 +16,7 @@ export const PADRAO = {
   dryRun: process.env.DRY_RUN === "1",
   variacaoMaxMin: 40, // horário varia um pouco por post
   atrasoMaxH: 6, // passou disso, não sai sozinho: nunca descarregar acúmulo
-  intervaloMinH: 12, // nunca 2 posts em menos que isso
+  intervaloMinH: Number(process.env.PUB_INTERVALO_MIN_H || 12), // nunca 2 posts em menos que isso
   esperaStatusMs: 60_000,
   tentativasStatus: 5,
   esperaRetryMs: 5_000,

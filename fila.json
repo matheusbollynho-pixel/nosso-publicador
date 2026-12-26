@@ -1,1 +1,85 @@
-[]
+[
+  {
+    "id": "w53-02",
+    "tipo": "carrossel",
+    "quando": "2026-12-29T15:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w53-02-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w53-02-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w53-02-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w53-02-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w53-02-5.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w53-02-6.jpg"
+    ],
+    "legenda": "Seu cliente não paga online? Tudo bem, ele pede do mesmo jeito.\n\nNo cardápio do Nosso, o cliente escolhe como quer pagar:\ndinheiro, com troco\nmaquininha na entrega\nPix na entrega\nPix ou cartão online, pra quem preferir\n\nTodas essas formas valem em todos os planos. Ninguém é obrigado a pagar antes de receber.\n\nA tarifa do Pix/cartão online é do meio de pagamento e fica à parte. O Nosso não cobra comissão por pedido.\n\nComo começar: você manda a foto do cardápio e a logo, a gente monta em 48h úteis, você testa, aprova e só então paga. Sem fidelidade.\n\nChama no WhatsApp (75) 98838-8629.\n\n#nosso #cardapiodigital #delivery #lanchonete #pauloafonso",
+    "status": "pendente",
+    "aprovado": true
+  },
+  {
+    "id": "w53-04",
+    "tipo": "reel",
+    "quando": "2026-12-30T11:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w53-04-1.mp4"
+    ],
+    "legenda": "4 coisas pra revisar no seu cardápio antes de 2027. Leva 5 minutos.\n\n1. Foto escura ou ruim. Foto boa ajuda o cliente a decidir. Marque as piores e refaça perto da janela.\n2. Item que acabou. Tira ou pausa. Cliente que pede e ouve \"acabou\" fica chateado.\n3. Horário de funcionamento. Confere os dias de virada e feriado.\n4. Preço velho. Insumo subiu? Passa item por item.\n\nFaz agora, enquanto a cozinha ainda está calma. Depois da virada o movimento volta e ninguém lembra.\n\nSalva pra fazer hoje.\n\n#nosso #cardapiodigital #lanchonete #donodenegocio #pauloafonso",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w53-04-capa.jpg"
+  },
+  {
+    "id": "w53-05",
+    "tipo": "reel",
+    "quando": "2026-12-31T11:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w53-05-1.mp4"
+    ],
+    "legenda": "Parada ou viva? Olha a diferença.\n\nÉ a mesma foto do mesmo lanche. Na primeira, parada. Na segunda, com zoom lento e brilho, do jeito que aparece no cardápio em tela cheia.\n\nQuem abre o cardápio pelo celular decide com o olho. Foto com movimento pode ajudar o cliente a decidir.\n\nNo Nosso a foto viva vem ligada em todos os planos. Você não precisa editar nada.\n\nCardápio de demonstração, só pra mostrar o efeito.\n\nQuer o seu assim? Manda a foto do seu cardápio no WhatsApp (75) 98838-8629.\n\n#cardapiodigital #delivery #hamburgueria #donodenegocio #pauloafonso",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w53-05-capa.jpg"
+  },
+  {
+    "id": "w53-06",
+    "tipo": "carrossel",
+    "quando": "2027-01-01T15:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w53-06-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w53-06-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w53-06-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w53-06-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w53-06-5.jpg"
+    ],
+    "legenda": "A 1ª resposta decide se o cliente pede ou some.\n\nSalva esse checklist e confere a sua:\n1. Cumprimente rápido.\n2. Mande o link do cardápio com foto.\n3. Diga a taxa do bairro quando perguntarem.\n\nÉ isso que a IA do Nosso faz no WhatsApp: cumprimenta, manda o link do cardápio e responde a taxa de entrega certa pro bairro.\n\nA IA no WhatsApp vem no plano Profissional (R$ 169/mês).\n\nQuer ver funcionando? Manda um oi no (75) 9118-4082. É a loja de demonstração: o pedido feito nela não é entregue.\n\n#cardapiodigital #whatsappdelivery #delivery #lanchonete #pauloafonso",
+    "status": "pendente",
+    "aprovado": true
+  },
+  {
+    "id": "w53-07",
+    "tipo": "carrossel",
+    "quando": "2027-01-03T15:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w53-07-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w53-07-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w53-07-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w53-07-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w53-07-5.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w53-07-6.jpg"
+    ],
+    "legenda": "Em R$ 10.000 vendidos, o app de delivery pode levar de R$ 1.520 a R$ 2.620.\n\nA conta:\n15,2% de R$ 10.000 = R$ 1.520\n26,2% de R$ 10.000 = R$ 2.620\nIsso todo mês. Em um ano, de R$ 18.240 a R$ 31.440.\n\nNo Nosso é mensalidade fixa, de R$ 89 a R$ 169, e 0% de comissão por pedido. Em um ano, de R$ 1.068 a R$ 2.028.\n\nRessalvas: percentuais da tabela oficial de planos de um app de delivery (dez/2026): 12% ou 23% de comissão + 3,2% de pagamento online. No Nosso, a tarifa do Pix/cartão online fica à parte. A conta vale para pedidos que chegam pelo seu cardápio próprio, não pelo app.\n\nQuer o seu cardápio próprio? Manda a foto do cardápio e a logo no WhatsApp (75) 98838-8629. A gente monta em 48h úteis, você testa, aprova e só então paga. Sem fidelidade.\n\n#cardapiodigital #delivery #comissao #restaurante #pauloafonso",
+    "status": "pendente",
+    "aprovado": true
+  },
+  {
+    "id": "w53-08",
+    "tipo": "reel",
+    "quando": "2027-01-03T19:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w53-08-1.mp4"
+    ],
+    "legenda": "Seu cardápio no ar em 3 passos.\n\n1. Você manda a foto do cardápio e a logo.\n2. A gente monta em 48h úteis (depois de receber cardápio, logo e as taxas por bairro).\n3. Você testa, pede os ajustes e aprova. Só então começa a cobrança.\n\nVocê tem 7 dias pra pedir ajustes. A loja de teste não recebe pedido real: ela só abre quando você aprova e começa a pagar. Plano mensal, sem fidelidade. Cancela quando quiser.\n\nPlanos a partir de R$ 89/mês, 0% de comissão por pedido. Tarifa do Pix/cartão online à parte.\n\nManda a foto do seu cardápio e a logo no WhatsApp (75) 98838-8629.\n\n#cardapiodigital #delivery #hamburgueria #donodenegocio #pauloafonso",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w53-08-capa.jpg"
+  }
+]

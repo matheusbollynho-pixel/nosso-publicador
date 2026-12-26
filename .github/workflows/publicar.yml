@@ -24,6 +24,7 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          PUB_INTERVALO_MIN_H: "3"
         run: node publicar.mjs
       - name: Avisar se quebrou
         if: failure()
