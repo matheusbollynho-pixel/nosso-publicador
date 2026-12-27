@@ -81,5 +81,89 @@
     "status": "pendente",
     "aprovado": true,
     "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w53-08-capa.jpg"
+  },
+  {
+    "id": "w03-02",
+    "tipo": "carrossel",
+    "quando": "2027-01-20T15:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w03-02-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w03-02-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w03-02-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w03-02-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w03-02-5.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w03-02-6.jpg"
+    ],
+    "legenda": "5 coisas pra conferir antes de abrir a loja, em Paulo Afonso ou onde for. Manda pro seu funcionário.\n\n1. Gás. 2. Internet, celular e maquininha carregados. 3. Geladeira na temperatura. 4. Embalagens contadas. 5. Quem abre o WhatsApp.\n\nParece básico, mas é o que mais atrapalha a primeira hora do dia.\n\n#nosso #pauloafonso #lanchonete #checklist #delivery",
+    "status": "pendente",
+    "aprovado": true
+  },
+  {
+    "id": "w03-04",
+    "tipo": "reel",
+    "quando": "2027-01-21T19:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w03-04-1.mp4"
+    ],
+    "legenda": "Você ganha quanto por hora na chapa?\n\nExemplo: R$ 3.000 é o que sobra no seu bolso depois de pagar as contas. Se você trabalha 12 horas por dia, 26 dias no mês, são 312 horas. R$ 3.000 ÷ 312 = cerca de R$ 9,60 por hora.\n\nÉ só um exemplo. Troque pelos seus números e veja o seu.\n\nManda pro seu sócio fazer a conta dele.\n\n#nosso #lanchonete #hamburgueria #donodelanchonete #empreendedorismo",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w03-04-capa.jpg"
+  },
+  {
+    "id": "w03-05",
+    "tipo": "reel",
+    "quando": "2027-01-22T11:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w03-05-1.mp4"
+    ],
+    "legenda": "Batata chegou murcha? Quatro cuidados que ajudam a chegar melhor.\n\n1. Batata em embalagem com respiro. Não feche a tampa ainda fumegando.\n2. Molho e salada à parte.\n3. Lanche embrulhado antes de ir pra caixa.\n4. Ficou pronto? Mande logo.\n\nÉ dica de bom senso. Cada loja testa o que funciona melhor no seu delivery, em Paulo Afonso ou em qualquer cidade.\n\nManda pro funcionário que fecha as caixas.\n\n#nosso #delivery #hamburgueria #lanchonete #pauloafonso",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w03-05-capa.jpg"
+  },
+  {
+    "id": "w03-06",
+    "tipo": "carrossel",
+    "quando": "2027-01-23T15:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w03-06-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w03-06-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w03-06-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w03-06-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w03-06-5.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w03-06-6.jpg"
+    ],
+    "legenda": "Faturei R$ 10 mil. Sobrou quanto?\n\nQuatro mitos que confundem faturamento com lucro:\n1. \"Faturei, é meu.\"\n2. \"Loja lotada é loja lucrando.\"\n3. \"Pix não tem custo.\"\n4. \"Se baixar o preço, vendo mais e ganho mais.\"\n\nNo carrossel tem a conta de cada um. Todos os números são de exemplo: troque pelos seus e veja o que sobra de verdade.\n\nManda pro sócio ou amigo que acredita em um desses.\n\n#nosso #lanchonete #hamburgueria #gestaoderestaurante #delivery",
+    "status": "pendente",
+    "aprovado": true
+  },
+  {
+    "id": "w03-07",
+    "tipo": "reel",
+    "quando": "2027-01-24T11:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w03-07-1.mp4"
+    ],
+    "legenda": "Sem cebola. Sumiu no caminho.\n\nTodo dono já refez lanche por causa de um recado perdido. No cardápio do Nosso, o cliente escreve a observação direto no carrinho, no campo \"Observação (ex: sem cebola)\".\n\nNo painel, o pedido chega com \"Obs: sem cebola\". A observação vai junto com o pedido.\n\nO vídeo mostra o cardápio da nossa loja de demonstração (Bora Burger). O card do painel é recriado, com dados de exemplo. Nenhum pedido foi finalizado.\n\nManda pro sócio que atende o balcão.\n\n#nosso #cardapiodigital #hamburgueria #lanchonete #delivery",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w03-07-capa.jpg"
+  },
+  {
+    "id": "w03-08",
+    "tipo": "carrossel",
+    "quando": "2027-01-25T15:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w03-08-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w03-08-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w03-08-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w03-08-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w03-08-5.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w03-08-6.jpg"
+    ],
+    "legenda": "Lanche de R$ 30 que sobra R$ 9: 10% de desconto come 1/3.\n\nA conta, de exemplo: preço R$ 30, insumo e embalagem R$ 21, sobra R$ 9. Com 10% de desconto (R$ 3), o preço vai a R$ 27 e sobra R$ 6. São R$ 3 a menos dos R$ 9 que sobravam, um terço.\n\nTrês respostas educadas pro cliente que pede desconto: combo, retirada e desconto na próxima compra. Brinde também custa, conte ele.\n\nManda pro sócio ou cônjuge que cede fácil.\n\n#nosso #lanchonete #hamburgueria #precificacao #delivery",
+    "status": "pendente",
+    "aprovado": true
   }
 ]
