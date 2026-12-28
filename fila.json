@@ -1001,5 +1001,29 @@
     "status": "pendente",
     "aprovado": true,
     "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-09-capa.jpg"
+  },
+  {
+    "id": "w01-04",
+    "tipo": "reel",
+    "quando": "2027-01-06T11:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w01-04-1.mp4"
+    ],
+    "legenda": "Seu cardápio parece Reels. Arrasta e pede.\n\nUm prato por tela, vídeo tocando e o botão de pedir sempre à mão. O cliente passa o dedo pro próximo, sem rolar lista.\n\nEsse é o cardápio de demonstração, uma loja de teste que a gente usa pra mostrar o sistema.\n\nO feed em vídeo é do plano Profissional, R$ 169/mês.\n\nGostou? Chama no WhatsApp (75) 98838-8629.\n\n#pauloafonso #cardapiodigital #hamburgueria #delivery #restaurante",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w01-04-capa.jpg"
+  },
+  {
+    "id": "w03-01",
+    "tipo": "reel",
+    "quando": "2027-01-19T11:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w03-01-1.mp4"
+    ],
+    "legenda": "Tá demorando? Vocês ainda estão abertos? Entrega um pouco mais longe? Tira a cebola de tudo?\n\nTodo dono de lanchonete ouve essas perguntas o dia inteiro. No Nosso, cada uma já tem resposta:\n\n✅ O cliente recebe no WhatsApp quando o pedido sai pra entrega.\n✅ A IA responde com o horário da sua loja.\n✅ A taxa do bairro aparece no cardápio antes do pedido.\n✅ O cliente escreve a observação (\"sem cebola\") no cardápio, e ela vai junto com o pedido.\n\nTaxa por bairro e observação estão em todos os planos. A IA de atendimento e os avisos no WhatsApp vêm no plano Profissional.\n\nManda pro sócio que vive respondendo o WhatsApp.\n\n#nosso #lanchonete #hamburgueria #delivery #pauloafonso",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w03-01-capa.jpg"
   }
 ]
