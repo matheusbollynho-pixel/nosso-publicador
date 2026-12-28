@@ -989,5 +989,17 @@
     "legenda": "Mesa esperando o garçom pra pedir? Dá pra fazer em 5 passos.\r\n\r\n1. O cliente encosta o celular na plaquinha (NFC) ou escaneia o QR.\r\n2. O cardápio da mesa abre, ligado à comanda.\r\n3. Ele escolhe e escreve a observação.\r\n4. Envia o pedido.\r\n5. O pedido chega no painel da loja.\r\n\r\nAviso de plano: no Essencial, a loja escolhe um canal por vez, delivery ou mesa. Os dois juntos são do Completo e do Profissional. A tela do slide 4 é recriada, com dados de exemplo.\r\n\r\nManda pro dono que ainda depende do garçom pra anotar tudo.\r\n\r\n#nosso #comandadigital #restaurante #cardapiodigital #lanchonete",
     "status": "pendente",
     "aprovado": true
+  },
+  {
+    "id": "w53-03",
+    "tipo": "reel",
+    "quando": "2026-12-29T19:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w53-03-1.mp4"
+    ],
+    "legenda": "\"Quanto é a entrega?\" Respondido sem você largar a chapa.\n\nOlha a conversa: o cliente perguntou de hambúrguer e recebeu os itens, a promoção do dia (era terça, Terça em Dobro) e o link com foto. Depois perguntou a taxa do Centro e o preço do X-Tudo. As respostas vieram na hora, com os dados do cardápio da loja.\n\nPergunta repetida o dia inteiro, e você com a mão na chapa.\n\nOs textos da IA são reais, da loja de demonstração. A conversa foi recriada na animação. O pedido feito na loja de demonstração não é entregue.\n\nA IA no WhatsApp vem no plano Profissional (R$ 169/mês).\n\nQuer testar? Manda um oi no (75) 9118-4082. Gostou? Chama no WhatsApp (75) 98838-8629.\n\n#nosso #hamburgueria #delivery #whatsapp #pauloafonso",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w53-03-capa.jpg"
   }
 ]
