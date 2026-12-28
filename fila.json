@@ -1025,5 +1025,35 @@
     "legenda": "Essencial, Completo ou Profissional: qual escolher?\r\n\r\nEssencial, R$ 89 por mês: cardápio, Pix e cartão na sua conta, painel, chat e frete por bairro. Delivery ou mesa, escolhe 1.\r\nCompleto, R$ 129 por mês: delivery e mesa juntos, impressão automática, relatórios, cupom, cashback e 3 colaboradores.\r\nProfissional, R$ 169 por mês: tudo do Completo, mais caixa por método, pagamento dividido na comanda, equipe com permissões, avisos do pedido e assistente virtual no WhatsApp.\r\n\r\n0% de comissão por pedido. A tarifa do Pix/cartão online é do meio de pagamento, à parte. Suporte direto com o fundador em todos os planos. A gente monta sua loja em 48h úteis, você só paga quando aprovar, sem fidelidade.\r\n\r\nChama no WhatsApp (75) 98838-8629 e conta o seu caso.\r\n\r\n#nosso #cardapiodigital #lanchonete #hamburgueria #delivery",
     "status": "pendente",
     "aprovado": true
+  },
+  {
+    "id": "j-35",
+    "tipo": "carrossel",
+    "quando": "2027-01-07T19:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-35-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-35-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-35-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-35-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-35-5.jpg"
+    ],
+    "legenda": "Cliente mandou \"boa noite\". A IA já contou a promoção do dia.\n\nFoi isso que aconteceu na nossa loja de demonstração, no dia 23/12. O cliente não perguntou de oferta. A IA do WhatsApp falou da Quarta da Pizza e mandou o cardápio com foto.\n\nFunciona assim: você marca o item como promoção do dia e escolhe o dia da semana. A IA usa a promoção de gancho e oferece pro cliente que está indeciso. Ela só fala do que você marcou. Não inventa promoção, e cupom ela não informa.\n\nA promoção do dia vem em todos os planos. A IA no WhatsApp é do plano Profissional, R$ 169/mês.\n\nQuer ver na prática? Manda um oi no (75) 9118-4082. É a loja de demonstração, então pedido feito lá não é entregue.\n\nQuer a sua loja assim? A gente monta, você aprova. Chama no WhatsApp (75) 98838-8629.\n\nConversa recriada. Loja de demonstração fictícia, cardápio e ofertas são exemplos.\n\n#nosso #whatsappbusiness #delivery #hamburgueria #pauloafonso",
+    "status": "pendente",
+    "aprovado": true
+  },
+  {
+    "id": "j-36",
+    "tipo": "carrossel",
+    "quando": "2027-01-09T11:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-36-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-36-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-36-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-36-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-36-5.jpg"
+    ],
+    "legenda": "Combo bonito no cardápio nem sempre sobra dinheiro no caixa.\n\nA conta é simples: some o custo de cada item, não só o preço. Depois veja quanto sobra com o desconto.\n\nEXEMPLO: lanche R$ 30 (custa R$ 12), batata R$ 12 (custa R$ 4), lata R$ 6 (custa R$ 3,50). Separado dá R$ 48 e sobram R$ 28,50. No combo a R$ 44 sobram R$ 24,50. O cliente economiza R$ 4 e você precisa vender mais combos pra compensar.\n\nFaça essa conta com os seus números, com o preço de hoje dos insumos. Os valores acima são só um exemplo.\n\nQuer o combo no cardápio digital, com foto? A gente monta, você aprova. WhatsApp (75) 98838-8629.\n\n#lanchonete #hamburgueria #donodelanchonete #pauloafonso #nosso",
+    "status": "pendente",
+    "aprovado": true
   }
 ]
