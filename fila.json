@@ -289,5 +289,113 @@
     "legenda": "Foto de prato que dá fome não precisa de câmera cara. Precisa de 5 regras.\n\n1. Luz de janela, sem flash.\n2. Câmera na altura do prato: lanche alto, de frente. Prato raso, de cima.\n3. Fundo limpo, sem bagunça em volta.\n4. Prato limpo: sem respingo e sem digital na borda.\n5. Chega perto: mostra a comida, não a mesa.\n\nSalva pra usar na próxima foto do cardápio. No Nosso, a foto ganha movimento (foto viva), em todos os planos.\n\nQuer um cardápio com foto que dá fome? Chama no WhatsApp (75) 98838-8629.\n\n#nosso #fotografiadecomida #cardapiodigital #hamburgueria #pauloafonso",
     "status": "pendente",
     "aprovado": true
+  },
+  {
+    "id": "w02-01",
+    "tipo": "reel",
+    "quando": "2027-01-02T11:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w02-01-1.mp4"
+    ],
+    "legenda": "Quanto vale um cliente que volta todo mês?\n\nFaz a conta com o seu ticket. No exemplo: R$ 45 x 1 pedido por mês x 12 meses = R$ 540 por ano, de um cliente só. É exemplo. O seu número pode ser outro.\n\nUma forma de dar motivo pra ele voltar é o cashback do Nosso. Você escolhe o percentual, o teto por pedido e a validade. Vale em entrega e retirada, não na mesa. Está nos planos Completo (R$ 129) e Profissional (R$ 169).\n\nGostou? Chama no WhatsApp (75) 98838-8629.\n\n#pauloafonso #cardapiodigital #delivery #hamburgueria #restaurante",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w02-01-capa.jpg"
+  },
+  {
+    "id": "w02-02",
+    "tipo": "carrossel",
+    "quando": "2027-01-12T15:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w02-02-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w02-02-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w02-02-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w02-02-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w02-02-5.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w02-02-6.jpg"
+    ],
+    "legenda": "Seu lanche dá lucro ou só dá trabalho?\n\nMuita gente põe preço no chute. Faz a conta de 1 lanche: ingredientes, embalagem, taxa do pagamento e o que você quer ganhar.\n\nExemplo: R$ 11,00 de ingredientes + R$ 1,50 de embalagem + R$ 1,25 de taxa (5% de R$ 25) = R$ 13,75. Sobram R$ 11,25 pra gás, luz, ajudante e o seu ganho. A taxa varia, confira a sua. Troque pelos seus números.\n\nNo Nosso, a promoção do dia (de/por) ajuda a testar preço. Está em todos os planos. A gente monta sua loja em 48h úteis e você só paga quando aprovar.\n\nGostou? Chama no WhatsApp (75) 98838-8629.\n\n#pauloafonso #precificacao #hamburgueria #lanchonete #delivery",
+    "status": "pendente",
+    "aprovado": true
+  },
+  {
+    "id": "w02-03",
+    "tipo": "reel",
+    "quando": "2027-01-13T19:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w02-03-1.mp4"
+    ],
+    "legenda": "Qual lanche vende mais? E em que hora lota?\n\nQuando você olha os números, fica mais fácil decidir o que comprar, o que destacar e quando reforçar a cozinha.\n\nOs Relatórios do Nosso mostram os mais vendidos, o horário de pico, o dia da semana e os bairros que mais pedem. Estão nos planos Completo (R$ 129) e Profissional (R$ 169). Os números vêm dos pedidos feitos pelo Nosso.\n\nA gente monta sua loja em 48h úteis e você só paga quando aprovar.\n\nGostou? Chama no WhatsApp (75) 98838-8629.\n\n(Tela recriada, dados de exemplo.)\n\n#pauloafonso #cardapiodigital #hamburgueria #delivery #restaurante",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w02-03-capa.jpg"
+  },
+  {
+    "id": "w02-04",
+    "tipo": "reel",
+    "quando": "2027-01-14T11:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w02-04-1.mp4"
+    ],
+    "legenda": "Quinta fraca? Teste um lanche em promoção só hoje.\n\nEscolhe 1 lanche num dia da semana, mostra o preço de antes riscado e o preço do dia. Dá pra ver se o cliente se mexe, sem mudar o cardápio inteiro.\n\nÉ a promoção do dia do Nosso. Aparece no cardápio com o preço \"de\" e o \"por\". Está em todos os planos.\n\nEsse é o cardápio de demonstração, uma loja de teste que a gente usa pra mostrar o sistema.\n\nA gente monta sua loja em 48h úteis e você só paga quando aprovar. Gostou? Chama no WhatsApp (75) 98838-8629.\n\n#pauloafonso #cardapiodigital #hamburgueria #delivery #promocao",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w02-04-capa.jpg"
+  },
+  {
+    "id": "w02-05",
+    "tipo": "carrossel",
+    "quando": "2027-01-15T15:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w02-05-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w02-05-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w02-05-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w02-05-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w02-05-5.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w02-05-6.jpg"
+    ],
+    "legenda": "Ainda anota pedido no caderninho?\n\nEndereço sem número, troco esquecido, taxa no chute. A correria da hora do almoço faz isso com qualquer um.\n\nNo Nosso, o pedido chega no painel com endereço, bairro e taxa, troco e forma de pagamento. Você confere numa tela só. (A tela do carrossel é recriada, com dados de exemplo.)\n\nPlano Essencial: R$ 89 por mês e 0% de comissão por pedido. A tarifa do Pix/cartão online fica à parte.\n\nA gente monta em 48h úteis e você só paga quando aprovar.\n\nGostou? Chama no WhatsApp (75) 98838-8629.\n\n#nosso #cardapiodigital #delivery #lanchonete #pauloafonso",
+    "status": "pendente",
+    "aprovado": true
+  },
+  {
+    "id": "w02-06",
+    "tipo": "reel",
+    "quando": "2027-01-16T11:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w02-06-1.mp4"
+    ],
+    "legenda": "Pedido novo e o celular bloqueado? O Nosso avisa no celular.\n\nQuando entra um pedido, chega uma notificação na tela, mesmo com o aparelho bloqueado. Você abre o painel e vê o que o cliente pediu.\n\nDois cuidados: ative as notificações no aparelho e, no iPhone, adicione o Nosso à tela de início.\n\nVale para todos os planos. O vídeo é uma animação, com tela recriada e dados de exemplo.\n\nGostou? Chama no WhatsApp (75) 98838-8629.\n\n#nosso #cardapiodigital #delivery #hamburgueria #pauloafonso",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w02-06-capa.jpg"
+  },
+  {
+    "id": "w02-07",
+    "tipo": "reel",
+    "quando": "2027-01-17T19:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w02-07-1.mp4"
+    ],
+    "legenda": "5% de volta no próximo pedido. Você escolhe.\n\nExemplo: pedido de R$ 50 x 5% = R$ 2,50 de volta. Os números são só de exemplo.\n\nNo cashback do Nosso, você define o percentual, o teto por pedido e a validade. O saldo fica no telefone do cliente.\n\nVale em entrega e retirada, não na mesa. Está nos planos Completo (R$ 129) e Profissional (R$ 169).\n\nGostou? Chama no WhatsApp (75) 98838-8629.\n\n#nosso #cashback #cardapiodigital #delivery #pauloafonso",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w02-07-capa.jpg"
+  },
+  {
+    "id": "w02-08",
+    "tipo": "carrossel",
+    "quando": "2027-01-18T15:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w02-08-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w02-08-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w02-08-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w02-08-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w02-08-5.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w02-08-6.jpg"
+    ],
+    "legenda": "Cliente sumiu? Avise sem encher o saco.\n\nO Volta, cliente manda sozinho um cupom pelo WhatsApp da sua loja pra quem não pede há alguns dias. Você escolhe quantos dias e qual cupom. Um lembrete com desconto pode trazer o cliente de novo.\n\nCom trava: você escolhe quantos por dia (até 50), nunca sai das 22h às 8h, e o cliente responde SAIR e para de receber.\n\nEstá no plano Profissional (R$ 169) ou no Completo (R$ 129) com o WhatsApp por R$ 39 por mês.\n\nA gente monta em 48h úteis e você só paga quando aprovar.\n\nGostou? Chama no WhatsApp (75) 98838-8629.\n\n#nosso #whatsapp #cardapiodigital #delivery #pauloafonso",
+    "status": "pendente",
+    "aprovado": true
   }
 ]
