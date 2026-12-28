@@ -397,5 +397,117 @@
     "legenda": "Cliente sumiu? Avise sem encher o saco.\n\nO Volta, cliente manda sozinho um cupom pelo WhatsApp da sua loja pra quem não pede há alguns dias. Você escolhe quantos dias e qual cupom. Um lembrete com desconto pode trazer o cliente de novo.\n\nCom trava: você escolhe quantos por dia (até 50), nunca sai das 22h às 8h, e o cliente responde SAIR e para de receber.\n\nEstá no plano Profissional (R$ 169) ou no Completo (R$ 129) com o WhatsApp por R$ 39 por mês.\n\nA gente monta em 48h úteis e você só paga quando aprovar.\n\nGostou? Chama no WhatsApp (75) 98838-8629.\n\n#nosso #whatsapp #cardapiodigital #delivery #pauloafonso",
     "status": "pendente",
     "aprovado": true
+  },
+  {
+    "id": "f-01",
+    "tipo": "reel",
+    "quando": "2027-02-01T11:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-01-1.mp4"
+    ],
+    "legenda": "Mesa 3 vai pra varanda. E a conta?\r\n\r\nNo Nosso, você migra a comanda pra outra mesa e ela vai inteira, com itens e pagamentos. Em fim de semana lotado, mesas encostadas viram uma conta só, e dá pra desfazer. É um detalhe pequeno que faz diferença na hora do aperto. A tela do vídeo é recriada, com dados de exemplo.\r\n\r\nDisponível em todos os planos, desde que o canal mesa esteja ligado. No Essencial, você escolhe um canal: mesa ou delivery.\r\n\r\nManda pro dono que já perdeu a conta quando o cliente trocou de lugar.\r\n\r\nA gente monta sua loja em 48h úteis e você só paga quando aprovar. Chama no WhatsApp (75) 98838-8629.\r\n\r\n#nosso #comandadigital #pauloafonso #restaurante #lanchonete",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-01-capa.jpg"
+  },
+  {
+    "id": "f-02",
+    "tipo": "carrossel",
+    "quando": "2027-02-01T19:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-02-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-02-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-02-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-02-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-02-5.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-02-6.jpg"
+    ],
+    "legenda": "10% do garçom na calculadora, no fim da noite?\r\n\r\nNo Nosso, a taxa de serviço de 10% soma no total da comanda de mesa, pra dividir com os garçons, e você liga e desliga quando quiser. Os 10% são só sobre o consumo, e se o cliente recusar, fica marcado. O couvert por pessoa é um valor fixo que o sistema soma pela quantidade que você informa ao abrir a comanda. Tem criança na mesa? Dá pra cobrar a brinquedoteca, também por valor fixo.\r\n\r\nAs contas do carrossel são exemplo, troque pelos seus valores. A tela é recriada, com dados de exemplo. Vale pra quem usa o canal mesa.\r\n\r\nManda pro garçom que fecha a conta.\r\n\r\nA gente monta sua loja em 48h úteis e você só paga quando aprovar. Chama no WhatsApp (75) 98838-8629.\r\n\r\n#nosso #comandadigital #restaurante #pauloafonso #gestaoderestaurante",
+    "status": "pendente",
+    "aprovado": true
+  },
+  {
+    "id": "f-03",
+    "tipo": "reel",
+    "quando": "2027-02-02T11:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-03-1.mp4"
+    ],
+    "legenda": "Meio a meio: soma as duas metades?\r\n\r\nConta de exemplo: a porção de batata custa R$ 20 e a de cebola, R$ 28. Na porção meio a meio, somar daria R$ 48, mas é uma porção só. Com a opção \"Cobrar só a opção mais cara\" ligada no grupo, o cliente paga R$ 28. Serve pra porção, pizza ou lanche de dois sabores. É um detalhe pequeno que faz diferença no preço certo. Valores de exemplo, tela recriada com dados de exemplo.\r\n\r\nDisponível em todos os planos.\r\n\r\nManda pro dono que vende meio a meio.\r\n\r\nA gente monta sua loja em 48h úteis e você só paga quando aprovar. Chama no WhatsApp (75) 98838-8629.\r\n\r\n#nosso #cardapiodigital #pizzaria #lanchonete #pauloafonso",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-03-capa.jpg"
+  },
+  {
+    "id": "f-04",
+    "tipo": "carrossel",
+    "quando": "2027-02-02T19:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-04-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-04-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-04-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-04-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-04-5.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-04-6.jpg"
+    ],
+    "legenda": "Cupom sem teto sai caro.\r\n\r\nExemplo: cupom de 30% num pedido de R$ 120,00 dá R$ 36,00 de desconto. Com 50 usos, são R$ 1.800,00. Com \"desconto máximo\" de R$ 15,00, o mesmo cupom custa no máximo R$ 750,00.\r\n\r\nNo Nosso, o cupom tem código, % ou R$, desconto máximo, valor mínimo do pedido, limite de usos e validade de/até. Cupom é dos planos Completo e Profissional. Os valores são exemplo, troque pelos seus. As telas são recriadas, com dados de exemplo.\r\n\r\nManda pro sócio que faz as promoções.\r\n\r\nA gente monta sua loja em 48h úteis e você só paga quando aprovar. Chama no WhatsApp (75) 98838-8629.\r\n\r\n#nosso #cardapiodigital #lanchonete #hamburgueria #pauloafonso",
+    "status": "pendente",
+    "aprovado": true
+  },
+  {
+    "id": "f-05",
+    "tipo": "reel",
+    "quando": "2027-02-03T11:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-05-1.mp4"
+    ],
+    "legenda": "R$ 50 num lanche de R$ 32. O motoboy leva troco?\r\n\r\nConta de exemplo: R$ 50 menos R$ 32 dá R$ 18 de troco. No Nosso, o checkout pergunta \"Precisa de troco para quanto?\" e o link do entregador mostra \"Levar troco para R$ 50\". O entregador já sai sabendo, sem ligar pro cliente. É um detalhe pequeno que faz diferença na porta do cliente. A tela do vídeo é recriada, com dados de exemplo.\r\n\r\nDisponível em todos os planos, com pagamento na entrega e link do entregador ligados (Configurações > Pedidos).\r\n\r\nManda pro dono que já viu motoboy voltar por causa de troco.\r\n\r\nA gente monta sua loja em 48h úteis e você só paga quando aprovar. Chama no WhatsApp (75) 98838-8629.\r\n\r\n#nosso #delivery #lanchonete #hamburgueria #pauloafonso",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-05-capa.jpg"
+  },
+  {
+    "id": "f-06",
+    "tipo": "carrossel",
+    "quando": "2027-02-03T19:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-06-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-06-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-06-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-06-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-06-5.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-06-6.jpg"
+    ],
+    "legenda": "Gerou o Pix e não pagou?\r\n\r\nNo Nosso, o lembrete de Pix não pago sai pelo WhatsApp da loja, uma vez só, com o código copia e cola. Você escolhe de 2 a 30 minutos pra esperar antes do aviso. Fica em Configurações, Avisos do pedido (WhatsApp).\r\n\r\nPlano Profissional, ou Essencial e Completo com o add-on de WhatsApp de R$ 39/mês. As telas do carrossel são recriadas, com dados de exemplo.\r\n\r\nManda pra quem cuida dos pedidos.\r\n\r\nA gente monta sua loja em 48h úteis e você só paga quando aprovar. Chama no WhatsApp (75) 98838-8629.\r\n\r\n#nosso #pix #cardapiodigital #lanchonete #delivery",
+    "status": "pendente",
+    "aprovado": true
+  },
+  {
+    "id": "f-07",
+    "tipo": "reel",
+    "quando": "2027-02-04T11:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-07-1.mp4"
+    ],
+    "legenda": "Dois no Pix, um no cartão, um no dinheiro.\r\n\r\nConta de exemplo: R$ 200 dividido por 4 dá R$ 50 cada. No Nosso, você usa o \"Dividir por\", registra cada parte com a forma de pagamento de cada um e a comanda fica aberta até fechar o total. É um detalhe pequeno que faz diferença na hora de fechar a mesa. A tela do vídeo é recriada, com dados de exemplo.\r\n\r\nPagamento dividido na comanda: plano Profissional. Fechar a comanda inteira de uma vez existe em todos os planos.\r\n\r\nManda pro dono que já ficou fazendo conta de cabeça na mesa cheia.\r\n\r\nA gente monta sua loja em 48h úteis e você só paga quando aprovar. Chama no WhatsApp (75) 98838-8629.\r\n\r\n#nosso #comandadigital #restaurante #pauloafonso #lanchonete",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-07-capa.jpg"
+  },
+  {
+    "id": "f-08",
+    "tipo": "carrossel",
+    "quando": "2027-02-04T19:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-08-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-08-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-08-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-08-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-08-5.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-08-6.jpg"
+    ],
+    "legenda": "7 detalhes pequenos que pesam no fim da noite.\r\n\r\n1. Migrar mesa sem perder a conta. 2. Unir mesas encostadas numa conta só. 3. Taxa de serviço de 10% e couvert por pessoa. 4. Meio a meio cobrando só a opção mais cara. 5. Troco no link do entregador. 6. Lembrete de Pix não pago. 7. Pagamento dividido na comanda.\r\n\r\nCada um tem o plano no carrossel. Mesa vale pra quem usa o canal mesa. O lembrete de Pix é do Profissional, ou com o add-on de WhatsApp de R$ 39/mês. O pagamento dividido é do Profissional. As telas são recriadas, com dados de exemplo.\r\n\r\nSalva e manda pro sócio.\r\n\r\nA gente monta sua loja em 48h úteis e você só paga quando aprovar. Chama no WhatsApp (75) 98838-8629.\r\n\r\n#nosso #cardapiodigital #restaurante #lanchonete #gestaoderestaurante",
+    "status": "pendente",
+    "aprovado": true
   }
 ]
