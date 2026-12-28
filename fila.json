@@ -455,22 +455,6 @@
     "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-05-capa.jpg"
   },
   {
-    "id": "f-06",
-    "tipo": "carrossel",
-    "quando": "2027-02-03T19:00:00-03:00",
-    "midia": [
-      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-06-1.jpg",
-      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-06-2.jpg",
-      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-06-3.jpg",
-      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-06-4.jpg",
-      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-06-5.jpg",
-      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-06-6.jpg"
-    ],
-    "legenda": "Gerou o Pix e não pagou?\r\n\r\nNo Nosso, o lembrete de Pix não pago sai pelo WhatsApp da loja, uma vez só, com o código copia e cola. Você escolhe de 2 a 30 minutos pra esperar antes do aviso. Fica em Configurações, Avisos do pedido (WhatsApp).\r\n\r\nVem no plano Profissional. As telas do carrossel são recriadas, com dados de exemplo.\r\n\r\nManda pra quem cuida dos pedidos.\r\n\r\nA gente monta sua loja em 48h úteis e você só paga quando aprovar. Chama no WhatsApp (75) 98838-8629.\r\n\r\n#nosso #pix #cardapiodigital #lanchonete #delivery",
-    "status": "pendente",
-    "aprovado": true
-  },
-  {
     "id": "f-07",
     "tipo": "reel",
     "quando": "2027-02-04T11:30:00-03:00",
@@ -481,22 +465,6 @@
     "status": "pendente",
     "aprovado": true,
     "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-07-capa.jpg"
-  },
-  {
-    "id": "f-08",
-    "tipo": "carrossel",
-    "quando": "2027-02-04T19:00:00-03:00",
-    "midia": [
-      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-08-1.jpg",
-      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-08-2.jpg",
-      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-08-3.jpg",
-      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-08-4.jpg",
-      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-08-5.jpg",
-      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-08-6.jpg"
-    ],
-    "legenda": "7 detalhes pequenos que pesam no fim da noite.\r\n\r\n1. Migrar mesa sem perder a conta. 2. Unir mesas encostadas numa conta só. 3. Taxa de serviço de 10% e couvert por pessoa. 4. Meio a meio cobrando só a opção mais cara. 5. Troco no link do entregador. 6. Lembrete de Pix não pago. 7. Pagamento dividido na comanda.\r\n\r\nCada um tem o plano no carrossel. Mesa vale pra quem usa o canal mesa. O lembrete de Pix e o pagamento dividido são do Profissional. As telas são recriadas, com dados de exemplo.\r\n\r\nSalva e manda pro sócio.\r\n\r\nA gente monta sua loja em 48h úteis e você só paga quando aprovar. Chama no WhatsApp (75) 98838-8629.\r\n\r\n#nosso #cardapiodigital #restaurante #lanchonete #gestaoderestaurante",
-    "status": "pendente",
-    "aprovado": true
   },
   {
     "id": "j-01",
@@ -1025,5 +993,37 @@
     "status": "pendente",
     "aprovado": true,
     "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w03-01-capa.jpg"
+  },
+  {
+    "id": "f-06",
+    "tipo": "carrossel",
+    "quando": "2027-02-03T19:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-06-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-06-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-06-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-06-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-06-5.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-06-6.jpg"
+    ],
+    "legenda": "Gerou o Pix e não pagou?\r\n\r\nNo Nosso, o lembrete de Pix não pago sai pelo WhatsApp da loja, uma vez só, com o código copia e cola. Você escolhe de 2 a 30 minutos pra esperar antes do aviso. Fica em Configurações, Avisos do pedido (WhatsApp).\r\n\r\nVem no plano Profissional. As telas do carrossel são recriadas, com dados de exemplo.\r\n\r\nManda pra quem cuida dos pedidos.\r\n\r\nA gente monta sua loja em 48h úteis e você só paga quando aprovar. Chama no WhatsApp (75) 98838-8629.\r\n\r\n#nosso #pix #cardapiodigital #lanchonete #delivery",
+    "status": "pendente",
+    "aprovado": true
+  },
+  {
+    "id": "f-08",
+    "tipo": "carrossel",
+    "quando": "2027-02-04T19:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-08-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-08-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-08-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-08-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-08-5.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-08-6.jpg"
+    ],
+    "legenda": "7 detalhes pequenos que pesam no fim da noite.\r\n\r\n1. Migrar mesa sem perder a conta. 2. Unir mesas encostadas numa conta só. 3. Taxa de serviço de 10% e couvert por pessoa. 4. Meio a meio cobrando só a opção mais cara. 5. Troco no link do entregador. 6. Lembrete de Pix não pago. 7. Pagamento dividido na comanda.\r\n\r\nCada um tem o plano no carrossel. Mesa vale pra quem usa o canal mesa. O lembrete de Pix e o pagamento dividido são do Profissional. As telas são recriadas, com dados de exemplo.\r\n\r\nSalva e manda pro sócio.\r\n\r\nA gente monta sua loja em 48h úteis e você só paga quando aprovar. Chama no WhatsApp (75) 98838-8629.\r\n\r\n#nosso #cardapiodigital #restaurante #lanchonete #gestaoderestaurante",
+    "status": "pendente",
+    "aprovado": true
   }
 ]
