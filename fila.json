@@ -165,5 +165,17 @@
     "legenda": "Lanche de R$ 30 que sobra R$ 9: 10% de desconto come 1/3.\n\nA conta, de exemplo: preço R$ 30, insumo e embalagem R$ 21, sobra R$ 9. Com 10% de desconto (R$ 3), o preço vai a R$ 27 e sobra R$ 6. São R$ 3 a menos dos R$ 9 que sobravam, um terço.\n\nTrês respostas educadas pro cliente que pede desconto: combo, retirada e desconto na próxima compra. Brinde também custa, conte ele.\n\nManda pro sócio ou cônjuge que cede fácil.\n\n#nosso #lanchonete #hamburgueria #precificacao #delivery",
     "status": "pendente",
     "aprovado": true
+  },
+  {
+    "id": "w53-01",
+    "tipo": "reel",
+    "quando": "2026-12-28T11:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w53-01-1.mp4"
+    ],
+    "legenda": "Cliente chama no WhatsApp e já recebe o cardápio com foto, na primeira resposta.\n\nOlha a conversa. O cliente só disse \"boa noite\" e a resposta veio com o link do cardápio. Depois perguntou se tinha açaí: o link já abriu direto no açaí, sem precisar procurar. A taxa do Centro e o Pix também foram respondidos na hora, com os dados da própria loja.\n\nVocê não precisa largar a chapa pra mandar foto, preço e link toda vez.\n\nÉ o texto real da IA na loja de demonstração (conversa recriada). Cardápio e ofertas são exemplos.\n\nA IA no WhatsApp vem no plano Profissional (R$ 169/mês).\n\nQuer ver na prática? Manda um oi no (75) 9118-4082 e testa. Gostou? Chama no WhatsApp (75) 98838-8629.\n\n#nosso #cardapiodigital #delivery #whatsapp #pauloafonso",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w53-01-capa.jpg"
   }
 ]
