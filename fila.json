@@ -759,22 +759,6 @@
     "aprovado": true
   },
   {
-    "id": "j-23",
-    "tipo": "carrossel",
-    "quando": "2027-01-26T11:30:00-03:00",
-    "midia": [
-      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-23-1.jpg",
-      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-23-2.jpg",
-      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-23-3.jpg",
-      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-23-4.jpg",
-      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-23-5.jpg",
-      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-23-6.jpg"
-    ],
-    "legenda": "Essencial, Completo ou Profissional: qual escolher?\r\n\r\nEssencial, R$ 89 por mês: cardápio, Pix e cartão na sua conta, painel, chat e frete por bairro. Delivery ou mesa, escolhe 1.\r\nCompleto, R$ 129 por mês: delivery e mesa juntos, impressão automática, relatórios, cupom, cashback e 3 colaboradores.\r\nProfissional, R$ 169 por mês: tudo do Completo, mais caixa por método, pagamento dividido na comanda, equipe com permissões, suporte prioritário e assistente virtual no WhatsApp.\r\n\r\n0% de comissão por pedido. A tarifa do Pix/cartão online é do meio de pagamento, à parte. A gente monta sua loja em 48h úteis, você só paga quando aprovar, sem fidelidade.\r\n\r\nChama no WhatsApp (75) 98838-8629 e conta o seu caso.\r\n\r\n#nosso #cardapiodigital #lanchonete #hamburgueria #delivery",
-    "status": "pendente",
-    "aprovado": true
-  },
-  {
     "id": "j-24",
     "tipo": "reel",
     "quando": "2027-01-26T19:00:00-03:00",
@@ -1025,5 +1009,21 @@
     "status": "pendente",
     "aprovado": true,
     "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w03-01-capa.jpg"
+  },
+  {
+    "id": "j-23",
+    "tipo": "carrossel",
+    "quando": "2027-01-26T11:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-23-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-23-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-23-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-23-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-23-5.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-23-6.jpg"
+    ],
+    "legenda": "Essencial, Completo ou Profissional: qual escolher?\r\n\r\nEssencial, R$ 89 por mês: cardápio, Pix e cartão na sua conta, painel, chat e frete por bairro. Delivery ou mesa, escolhe 1.\r\nCompleto, R$ 129 por mês: delivery e mesa juntos, impressão automática, relatórios, cupom, cashback e 3 colaboradores.\r\nProfissional, R$ 169 por mês: tudo do Completo, mais caixa por método, pagamento dividido na comanda, equipe com permissões, avisos do pedido e assistente virtual no WhatsApp.\r\n\r\n0% de comissão por pedido. A tarifa do Pix/cartão online é do meio de pagamento, à parte. Suporte direto com o fundador em todos os planos. A gente monta sua loja em 48h úteis, você só paga quando aprovar, sem fidelidade.\r\n\r\nChama no WhatsApp (75) 98838-8629 e conta o seu caso.\r\n\r\n#nosso #cardapiodigital #lanchonete #hamburgueria #delivery",
+    "status": "pendente",
+    "aprovado": true
   }
 ]
