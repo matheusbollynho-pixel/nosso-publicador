@@ -989,5 +989,17 @@
     "status": "pendente",
     "aprovado": true,
     "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w53-03-capa.jpg"
+  },
+  {
+    "id": "f-09",
+    "tipo": "reel",
+    "quando": "2027-02-05T11:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-09-1.mp4"
+    ],
+    "legenda": "Pizza meio a meio: soma as duas metades?\n\nConta de exemplo: calabresa a R$ 35 e frango com catupiry a R$ 39. Somar daria R$ 74, mas é uma pizza só. Com \"Cobrar só a opção mais cara\" ligado no grupo de sabores, o cliente escolhe os dois e paga R$ 39. No cardápio ele já vê o aviso \"Cobramos o valor da opção mais cara\", sem surpresa no fim. Valores de exemplo, tela recriada com dados de exemplo.\n\nDisponível em todos os planos.\n\nManda pro dono de pizzaria.\n\nA gente monta sua loja em 48h úteis e você só paga quando aprovar. Chama no WhatsApp (75) 98838-8629.\n\n#nosso #cardapiodigital #pizzaria #pizza #pauloafonso",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/f-09-capa.jpg"
   }
 ]
