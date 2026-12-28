@@ -509,5 +509,469 @@
     "legenda": "7 detalhes pequenos que pesam no fim da noite.\r\n\r\n1. Migrar mesa sem perder a conta. 2. Unir mesas encostadas numa conta só. 3. Taxa de serviço de 10% e couvert por pessoa. 4. Meio a meio cobrando só a opção mais cara. 5. Troco no link do entregador. 6. Lembrete de Pix não pago. 7. Pagamento dividido na comanda.\r\n\r\nCada um tem o plano no carrossel. Mesa vale pra quem usa o canal mesa. O lembrete de Pix é do Profissional, ou com o add-on de WhatsApp de R$ 39/mês. O pagamento dividido é do Profissional. As telas são recriadas, com dados de exemplo.\r\n\r\nSalva e manda pro sócio.\r\n\r\nA gente monta sua loja em 48h úteis e você só paga quando aprovar. Chama no WhatsApp (75) 98838-8629.\r\n\r\n#nosso #cardapiodigital #restaurante #lanchonete #gestaoderestaurante",
     "status": "pendente",
     "aprovado": true
+  },
+  {
+    "id": "j-01",
+    "tipo": "reel",
+    "quando": "2027-01-01T11:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-01-1.mp4"
+    ],
+    "legenda": "Feriado, loja aberta. Três coisas que o cardápio faz por você.\r\n\r\n1. O cliente vê a foto do lanche antes de pedir. 2. A taxa do bairro já sai calculada. 3. O pedido chega no painel com endereço e observação.\r\n\r\nEm Paulo Afonso ou onde for, feriado é dia de pedido. Esses recursos estão em todos os planos.\r\n\r\nManda pro seu sócio que abre no feriado.\r\n\r\n#nosso #pauloafonso #lanchonete #delivery #hamburgueria",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-01-capa.jpg"
+  },
+  {
+    "id": "j-02",
+    "tipo": "carrossel",
+    "quando": "2027-01-02T19:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-02-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-02-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-02-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-02-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-02-5.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-02-6.jpg"
+    ],
+    "legenda": "Janeiro apertado: 4 lugares onde seu dinheiro vaza.\r\n\r\nComissão por pedido, lanche refeito por recado perdido, item que acabou mas continua no cardápio e hora de pico gasta digitando pedido. No Nosso, a comissão é 0% e a tarifa do Pix ou cartão online fica à parte, com o meio de pagamento.\r\n\r\nA tela do painel no carrossel é recriada, com dados de exemplo.\r\n\r\nManda pro dono que está fechando as contas de dezembro.\r\n\r\n#nosso #delivery #lanchonete #hamburgueria #gestaoderestaurante",
+    "status": "pendente",
+    "aprovado": true
+  },
+  {
+    "id": "j-03",
+    "tipo": "reel",
+    "quando": "2027-01-04T19:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-03-1.mp4"
+    ],
+    "legenda": "Cadê meu pedido? Quem vende por WhatsApp ouve isso toda hora.\r\n\r\nNo Nosso, o cliente vê as etapas na própria tela: Recebido, Preparando, Saiu pra entrega, Entregue. Isso vale para todos os planos. A IA que responde o status no WhatsApp é do plano Profissional. A conversa do vídeo é um exemplo, na loja de demonstração.\r\n\r\nManda pro sócio que atende telefone o dia todo.\r\n\r\n#nosso #delivery #lanchonete #donodelanchonete #hamburgueria",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-03-capa.jpg"
+  },
+  {
+    "id": "j-04",
+    "tipo": "carrossel",
+    "quando": "2027-01-06T19:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-04-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-04-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-04-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-04-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-04-5.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-04-6.jpg"
+    ],
+    "legenda": "Os Reis levaram ouro. Pra montar seu cardápio, a gente só pede 3 coisas.\r\n\r\nFoto do cardápio, logo e taxas por bairro. Com isso a gente monta sua loja no Nosso em 48h úteis. Você testa, pede os ajustes e só paga quando aprovar. Sem fidelidade. A loja de teste não recebe pedido de verdade.\r\n\r\nAqui em Paulo Afonso, o fundador monta a sua loja.\r\n\r\nManda as 3 coisas no WhatsApp (75) 98838-8629.\r\n\r\n#nosso #pauloafonso #cardapiodigital #lanchonete #delivery",
+    "status": "pendente",
+    "aprovado": true
+  },
+  {
+    "id": "j-05",
+    "tipo": "reel",
+    "quando": "2027-01-08T19:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-05-1.mp4"
+    ],
+    "legenda": "Sexta de pico: 20 pedidos no WhatsApp. Quanto tempo você gasta digitando?\r\n\r\nExemplo: 3 minutos para digitar cada pedido. 20 x 3 = 60 minutos, uma hora inteira. Com o link do cardápio, o cliente monta o pedido sozinho, com observação e tudo. Vale para todos os planos. É só uma conta de exemplo: troque pelos seus números.\r\n\r\nManda pro sócio que digita pedido a noite toda.\r\n\r\n#nosso #whatsapp #lanchonete #donodelanchonete #delivery",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-05-capa.jpg"
+  },
+  {
+    "id": "j-06",
+    "tipo": "carrossel",
+    "quando": "2027-01-09T19:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-06-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-06-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-06-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-06-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-06-5.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-06-6.jpg"
+    ],
+    "legenda": "Mito: cardápio próprio é trabalho dobrado.\r\n\r\nQuatro mitos que seguram dono de lanchonete: ter que montar tudo sozinho, pagar sem ver funcionando, ganhar mais uma tela pra vigiar e ficar preso num contrato.\r\n\r\nNo Nosso, a gente monta a loja em 48h úteis, você testa, e só paga quando aprovar. O plano é mensal, sem fidelidade. A tela do painel no carrossel é recriada, com dados de exemplo.\r\n\r\nQual mito você acreditava? Conta nos comentários.\r\n\r\n#nosso #cardapiodigital #lanchonete #hamburgueria #delivery",
+    "status": "pendente",
+    "aprovado": true
+  },
+  {
+    "id": "j-07",
+    "tipo": "reel",
+    "quando": "2027-01-10T11:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-07-1.mp4"
+    ],
+    "legenda": "Loja fechada, cardápio aberto.\r\n\r\nNa tela recriada, o cliente chega fora do horário e ainda vê as fotos e os itens. Pedir fica bloqueado até a loja abrir, e a abertura e o fechamento seguem o horário que você configura. Vale para todos os planos.\r\n\r\nManda pro sócio que fecha às 22h e perde quem chega depois.\r\n\r\n#nosso #cardapiodigital #lanchonete #hamburgueria #delivery",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-07-capa.jpg"
+  },
+  {
+    "id": "j-08",
+    "tipo": "carrossel",
+    "quando": "2027-01-11T11:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-08-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-08-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-08-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-08-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-08-5.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-08-6.jpg"
+    ],
+    "legenda": "Acabou o bacon no meio da noite? Marque esgotado em 1 toque.\r\n\r\nNo painel do Nosso, cada item do cardápio tem um interruptor. Esgotado, ele fica apagado pro cliente, com a foto em cinza e a palavra \"Indisponível\" no lugar do botão de pedir. Chegou reposição, é só ligar de novo.\r\n\r\nAs telas do carrossel são recriadas, com dados de exemplo.\r\n\r\nManda pro funcionário que fecha a noite com você.\r\n\r\n#nosso #cardapiodigital #hamburgueria #lanchonete #delivery",
+    "status": "pendente",
+    "aprovado": true
+  },
+  {
+    "id": "j-09",
+    "tipo": "reel",
+    "quando": "2027-01-12T11:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-09-1.mp4"
+    ],
+    "legenda": "Taxa de entrega no chute? Faz a conta.\r\n\r\nExemplo: taxa única de R$ 5, mas a entrega para o bairro longe custa R$ 7. Você perde R$ 2. Com 10 entregas por dia para esse bairro, 26 dias no mês: R$ 2 x 10 x 26 = R$ 520. No Nosso, cada bairro tem a sua taxa, por horário, em todos os planos. A conta é só um exemplo: troque pelos seus números.\r\n\r\nManda pro sócio que cobra o mesmo frete pra todo lado.\r\n\r\n#nosso #taxadeentrega #lanchonete #donodelanchonete #delivery",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-09-capa.jpg"
+  },
+  {
+    "id": "j-10",
+    "tipo": "carrossel",
+    "quando": "2027-01-13T11:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-10-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-10-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-10-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-10-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-10-5.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-10-6.jpg"
+    ],
+    "legenda": "Seu link da bio vende? Cinco itens pra conferir hoje.\r\n\r\nAbre direto no cardápio, tem foto, mostra a taxa de entrega, deixa claro como pagar e tem QR no balcão. Se faltar algum, o cliente de Paulo Afonso (ou de qualquer cidade) desiste sem avisar.\r\n\r\nNo Nosso, o cartaz com QR do cardápio sai pronto no painel. A tela no carrossel é recriada, com dados de exemplo.\r\n\r\nQuantos itens da lista a sua loja já tem? Conta nos comentários.\r\n\r\n#nosso #pauloafonso #linknabio #lanchonete #delivery",
+    "status": "pendente",
+    "aprovado": true
+  },
+  {
+    "id": "j-11",
+    "tipo": "reel",
+    "quando": "2027-01-14T19:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-11-1.mp4"
+    ],
+    "legenda": "Põe bacon extra? Quanto fica?\r\n\r\nNo Nosso, o adicional já vem com o preço dentro do item e o total soma sozinho. O cliente marca, vê o valor e pede, sem ficar perguntando no WhatsApp. Vale para todos os planos. Valores do vídeo são só exemplo.\r\n\r\nManda pro sócio que responde essa pergunta todo dia.\r\n\r\n#nosso #cardapiodigital #hamburgueria #lanchonete #delivery",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-11-capa.jpg"
+  },
+  {
+    "id": "j-12",
+    "tipo": "carrossel",
+    "quando": "2027-01-15T11:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-12-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-12-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-12-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-12-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-12-5.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-12-6.jpg"
+    ],
+    "legenda": "Cancelou pedido pago? Veja o estorno em 3 passos.\r\n\r\nNo painel do Nosso: abra o pedido, toque em \"Cancelar e estornar\" e escreva o motivo. O Nosso cancela e dispara o estorno no Mercado Pago da sua loja. Se o estorno falhar, o painel avisa e o pedido não é cancelado.\r\n\r\nO prazo pro dinheiro voltar depende do Mercado Pago e do banco do cliente. Vale pra Pix e cartão online. A tela do carrossel é recriada, com dados de exemplo.\r\n\r\nManda pro sócio que cuida do caixa.\r\n\r\n#nosso #mercadopago #pix #lanchonete #delivery",
+    "status": "pendente",
+    "aprovado": true
+  },
+  {
+    "id": "j-13",
+    "tipo": "reel",
+    "quando": "2027-01-16T19:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-13-1.mp4"
+    ],
+    "legenda": "Calorão em Paulo Afonso: seu açaí está a 1 toque?\r\n\r\nNa loja de demonstração, o cliente abre o cardápio, toca na categoria e o açaí aparece com foto. Cardápio com foto e categorias vale para todos os planos.\r\n\r\nManda pro sócio que vende gelado no calor.\r\n\r\n#nosso #pauloafonso #acai #lanchonete #delivery",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-13-capa.jpg"
+  },
+  {
+    "id": "j-14",
+    "tipo": "carrossel",
+    "quando": "2027-01-17T11:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-14-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-14-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-14-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-14-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-14-5.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-14-6.jpg"
+    ],
+    "legenda": "O Pix do pedido cai direto na sua conta.\r\n\r\nNo cardápio do Nosso, o cliente paga com Pix ou cartão online e a cobrança sai no Mercado Pago da própria loja. Sem comissão por pedido: o Nosso cobra só a mensalidade.\r\n\r\nA tarifa do Pix e do cartão online é do meio de pagamento, à parte. O prazo para o dinheiro cair depende do Mercado Pago. Vale para todos os planos. A tela do carrossel é recriada, com dados de exemplo.\r\n\r\nDono de lanchonete em Paulo Afonso: chama no WhatsApp (75) 98838-8629.\r\n\r\n#nosso #cardapiodigital #lanchonete #pauloafonso #delivery",
+    "status": "pendente",
+    "aprovado": true
+  },
+  {
+    "id": "j-15",
+    "tipo": "reel",
+    "quando": "2027-01-18T11:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-15-1.mp4"
+    ],
+    "legenda": "Um pedido errado custa mais que o lanche.\r\n\r\nExemplo: lanche vendido por R$ 18. Refazer custa R$ 10, a embalagem R$ 2 e a nova entrega R$ 8. Total: R$ 20, mais que o lanche. No Nosso, o endereço e a observação do cliente chegam no painel, em todos os planos. A conta é só um exemplo: troque pelos seus números.\r\n\r\nManda pro sócio que já refez pedido por engano.\r\n\r\n#nosso #pedidoerrado #lanchonete #donodelanchonete #delivery",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-15-capa.jpg"
+  },
+  {
+    "id": "j-17",
+    "tipo": "reel",
+    "quando": "2027-01-20T11:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-17-1.mp4"
+    ],
+    "legenda": "Pediram 8 lanches na mesa 4. Ninguém estava lá.\r\n\r\nTrote de pedido na mesa dá prejuízo e bagunça a cozinha. No Nosso, a comanda abre com um PIN de 4 dígitos: o garçom leva, o cliente digita e só então o cardápio libera. A tela do vídeo é recriada, com dados de exemplo.\r\n\r\nMesa em todos os planos. No Essencial você escolhe um canal: delivery ou mesa.\r\n\r\nManda pro dono que ainda deixa a mesa aberta pra qualquer um pedir.\r\n\r\n#nosso #comandadigital #lanchonete #restaurante #cardapiodigital",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-17-capa.jpg"
+  },
+  {
+    "id": "j-18",
+    "tipo": "carrossel",
+    "quando": "2027-01-21T11:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-18-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-18-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-18-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-18-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-18-5.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-18-6.jpg"
+    ],
+    "legenda": "X-Salada ou \"Salada Dourada da Casa\"? Qual dá mais fome?\r\n\r\nTrês ajustes no item do cardápio:\r\n1. Nome que diz o que é.\r\n2. Descrição de uma linha com o que vai dentro.\r\n3. Foto boa, de perto.\r\n\r\nNo cardápio do Nosso, cada item tem foto, nome e descrição, tudo no mesmo card. O card do slide 4 é recriado, com dados de exemplo.\r\n\r\nManda pro dono que ainda chama o lanche de \"Especial\".\r\n\r\n#nosso #cardapiodigital #hamburgueria #lanchonete #delivery",
+    "status": "pendente",
+    "aprovado": true
+  },
+  {
+    "id": "j-19",
+    "tipo": "reel",
+    "quando": "2027-01-22T19:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-19-1.mp4"
+    ],
+    "legenda": "Pedido novo caiu na impressora. Ninguém gritou.\r\n\r\nNa hora de pico, pedido gritado vira pedido errado. No Nosso, o pedido chega no painel e o cupom sai na impressora da cozinha, com endereço e observação. A tela do vídeo é recriada, com dados de exemplo.\r\n\r\nImpressão automática: planos Completo e Profissional.\r\n\r\nManda pro cozinheiro que já ouviu 5 pedidos de uma vez.\r\n\r\n#nosso #cozinha #lanchonete #hamburgueria #impressaoautomatica",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-19-capa.jpg"
+  },
+  {
+    "id": "j-20",
+    "tipo": "carrossel",
+    "quando": "2027-01-23T11:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-20-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-20-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-20-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-20-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-20-5.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-20-6.jpg"
+    ],
+    "legenda": "Mesa de 4 quer dividir a conta? Sem calculadora.\r\n\r\nNa comanda do Nosso, o garçom digita em quantas pessoas a conta será dividida e o valor de cada parte já aparece. Se alguém paga uma fração diferente, dá pra editar o valor e registrar cada pagamento.\r\n\r\nAviso de plano: \"Pagamento dividido na comanda\" é do plano Profissional. A tela do slide 3 é recriada, com dados de exemplo.\r\n\r\nDono de restaurante em Paulo Afonso: manda \"mesa\" no WhatsApp (75) 98838-8629 e a gente mostra.\r\n\r\n#nosso #comandadigital #restaurante #pauloafonso #gestaoderestaurante",
+    "status": "pendente",
+    "aprovado": true
+  },
+  {
+    "id": "j-21",
+    "tipo": "reel",
+    "quando": "2027-01-24T19:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-21-1.mp4"
+    ],
+    "legenda": "Seu lanche aparece no Google? 4 passos pra começar em Paulo Afonso.\r\n\r\n1. Crie o perfil da empresa.\r\n2. Deixe horário e telefone certos.\r\n3. Suba fotos do seu lanche.\r\n4. Coloque o link do seu cardápio no perfil.\r\n\r\nO cardápio do vídeo é da loja de demonstração do Nosso. Não dá pra prometer posição no Google, mas perfil completo ajuda o cliente a te encontrar.\r\n\r\nManda pro dono que ainda não tem perfil no Google.\r\n\r\n#nosso #pauloafonso #googlemeunegocio #lanchonete #hamburgueria",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-21-capa.jpg"
+  },
+  {
+    "id": "j-22",
+    "tipo": "carrossel",
+    "quando": "2027-01-25T11:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-22-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-22-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-22-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-22-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-22-5.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-22-6.jpg"
+    ],
+    "legenda": "Fechar o caixa sem calculadora.\r\n\r\nO Nosso mostra quanto entrou por forma de pagamento: Pix, cartão e dinheiro, cada um no seu lugar. Você confere o dinheiro com a gaveta e o Pix e o cartão com o extrato.\r\n\r\nAviso de plano: \"Caixa por método\" é do plano Profissional. Os números do slide 3 são de exemplo, em tela recriada. Troque pelos seus.\r\n\r\nManda pro dono que fecha o caixa de madrugada.\r\n\r\n#nosso #gestaoderestaurante #lanchonete #hamburgueria #delivery",
+    "status": "pendente",
+    "aprovado": true
+  },
+  {
+    "id": "j-23",
+    "tipo": "carrossel",
+    "quando": "2027-01-26T11:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-23-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-23-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-23-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-23-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-23-5.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-23-6.jpg"
+    ],
+    "legenda": "Essencial, Completo ou Profissional: qual escolher?\r\n\r\nEssencial, R$ 89 por mês: cardápio, Pix e cartão na sua conta, painel, chat e frete por bairro. Delivery ou mesa, escolhe 1.\r\nCompleto, R$ 129 por mês: delivery e mesa juntos, impressão automática, relatórios, cupom, cashback e 3 colaboradores.\r\nProfissional, R$ 169 por mês: tudo do Completo, mais caixa por método, pagamento dividido na comanda, equipe com permissões, suporte prioritário e assistente virtual no WhatsApp.\r\n\r\n0% de comissão por pedido. A tarifa do Pix/cartão online é do meio de pagamento, à parte. A gente monta sua loja em 48h úteis, você só paga quando aprovar, sem fidelidade.\r\n\r\nChama no WhatsApp (75) 98838-8629 e conta o seu caso.\r\n\r\n#nosso #cardapiodigital #lanchonete #hamburgueria #delivery",
+    "status": "pendente",
+    "aprovado": true
+  },
+  {
+    "id": "j-24",
+    "tipo": "reel",
+    "quando": "2027-01-26T19:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-24-1.mp4"
+    ],
+    "legenda": "Cliente busca? Então sem frete.\r\n\r\nNo Nosso, o cliente escolhe entrega ou retirar no local, e o pedido aparece no painel como retirada. Você decide se aceita entrega, retirada ou as duas. A tela do vídeo é recriada, com dados de exemplo.\r\n\r\nDisponível em todos os planos.\r\n\r\nManda pro dono que perde pedido pequeno por causa do frete.\r\n\r\n#nosso #retiradanolocal #lanchonete #delivery #cardapiodigital",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-24-capa.jpg"
+  },
+  {
+    "id": "j-25",
+    "tipo": "carrossel",
+    "quando": "2027-01-27T11:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-25-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-25-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-25-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-25-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-25-5.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-25-6.jpg"
+    ],
+    "legenda": "Pico do almoço: 5 passos pra não atropelar a cozinha.\r\n\r\nAntes do pico, deixe tudo à mão e escolha uma pessoa pra conferir os pedidos. Durante, faça primeiro o que sai rápido e avise o tempo real. No fim, descubra o seu horário mais cheio de verdade.\r\n\r\nNo painel do Nosso, o relatório \"Horário de pico\" mostra isso por hora. A tela do carrossel é recriada, com dados de exemplo. Relatórios são do plano Completo ou acima.\r\n\r\nManda pro funcionário que segura o almoço.\r\n\r\n#nosso #lanchonete #hamburgueria #delivery #gestaoderestaurante",
+    "status": "pendente",
+    "aprovado": true
+  },
+  {
+    "id": "j-26",
+    "tipo": "reel",
+    "quando": "2027-01-27T19:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-26-1.mp4"
+    ],
+    "legenda": "Todo mundo com a mesma senha?\r\n\r\nSenha repartida com a equipe toda é risco. No Nosso, cada funcionário entra com o próprio login, e você escolhe o que cada papel pode ver. A tela do vídeo é recriada, com dados de exemplo.\r\n\r\nLogins por colaborador: até 3 no plano Completo, ilimitado no Profissional. Escolher o que cada papel vê é do Profissional.\r\n\r\nManda pro sócio que divide a senha com a equipe toda.\r\n\r\n#nosso #equipe #restaurante #lanchonete #gestao",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-26-capa.jpg"
+  },
+  {
+    "id": "j-27",
+    "tipo": "carrossel",
+    "quando": "2027-01-28T11:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-27-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-27-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-27-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-27-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-27-5.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-27-6.jpg"
+    ],
+    "legenda": "Tá demorando? Avise o tempo antes do pedido.\r\n\r\nNo cardápio do Nosso, o tempo estimado de entrega aparece no topo, ao lado do rótulo de entrega. Quem muda é você, no painel: Configurações, Perfil, \"Tempo estimado de entrega\".\r\n\r\nEm dia de pico, aumente. Em dia calmo, reduza. Prometa só o que dá pra cumprir. As telas do carrossel são recriadas, com dados de exemplo. Vale para todos os planos.\r\n\r\nManda pro sócio que atende o WhatsApp.\r\n\r\n#nosso #cardapiodigital #hamburgueria #lanchonete #delivery",
+    "status": "pendente",
+    "aprovado": true
+  },
+  {
+    "id": "j-28",
+    "tipo": "carrossel",
+    "quando": "2027-01-28T19:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-28-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-28-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-28-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-28-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-28-5.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-28-6.jpg"
+    ],
+    "legenda": "Seu cardápio já foi testado por quem não é você?\r\n\r\nSeis checagens pra fazer hoje: abrir pelo 4G, achar um lanche, escrever observação no carrinho, conferir a taxa do seu bairro, ver o horário e pedir pra alguém de fora tentar sozinho.\r\n\r\nPra treinar o olhar, peça no WhatsApp (75) 98838-8629 o link da loja de demonstração do Nosso e vá até o carrinho, sem finalizar pedido. A tela do carrossel é recriada, com dados de exemplo.\r\n\r\nManda pro amigo que vai testar.\r\n\r\n#nosso #cardapiodigital #lanchonete #hamburgueria #delivery",
+    "status": "pendente",
+    "aprovado": true
+  },
+  {
+    "id": "j-29",
+    "tipo": "reel",
+    "quando": "2027-01-29T11:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-29-1.mp4"
+    ],
+    "legenda": "Quantos toques até o lanche no carrinho? Contei na loja de demonstração.\r\n\r\nCardápio aberto, um toque no mais, um toque em ver carrinho. Caminho curto ajuda o cliente a não desistir no meio. Essa é a loja de demonstração do Nosso, e nenhum pedido foi finalizado.\r\n\r\nQuer um cardápio assim? Chama no WhatsApp (75) 98838-8629.\r\n\r\n#nosso #cardapiodigital #lanchonete #hamburgueria #delivery",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-29-capa.jpg"
+  },
+  {
+    "id": "j-30",
+    "tipo": "carrossel",
+    "quando": "2027-01-29T19:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-30-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-30-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-30-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-30-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-30-5.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-30-6.jpg"
+    ],
+    "legenda": "4 perguntas que todo dono faz antes de assinar.\r\n\r\nTem fidelidade? Não, o plano é mensal. Quando eu pago? Só quando aprovar. Quanto tempo pra montar? 48h úteis depois que você manda foto do cardápio, logo e taxas por bairro. Tem comissão por pedido? 0%.\r\n\r\nA tarifa do Pix ou do cartão online é do meio de pagamento, cobrada à parte. Atendemos dono em Paulo Afonso e região.\r\n\r\nManda a foto do seu cardápio no WhatsApp.\r\n\r\n#nosso #pauloafonso #cardapiodigital #lanchonete #delivery",
+    "status": "pendente",
+    "aprovado": true
+  },
+  {
+    "id": "j-31",
+    "tipo": "reel",
+    "quando": "2027-01-30T11:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-31-1.mp4"
+    ],
+    "legenda": "Carnaval chegando. Sua loja abre sozinha?\r\n\r\nNo Nosso, a loja abre e fecha no horário que você marcar, e cada pedido novo apita no celular. Dá pra aproveitar o movimento sem ficar de olho na tela. As telas do vídeo são recriadas, com dados de exemplo.\r\n\r\nEm todos os planos. No iPhone, o aviso pede para adicionar o app à tela de início.\r\n\r\nManda pro dono de Paulo Afonso que vai abrir no Carnaval.\r\n\r\n#nosso #pauloafonso #carnaval #lanchonete #delivery",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-31-capa.jpg"
+  },
+  {
+    "id": "j-32",
+    "tipo": "carrossel",
+    "quando": "2027-01-30T19:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-32-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-32-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-32-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-32-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-32-5.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-32-6.jpg"
+    ],
+    "legenda": "Fecha janeiro: 5 números pra olhar hoje.\r\n\r\n1. O que mais vendeu. 2. O horário de pico. 3. Os bairros que mais pedem. 4. Quantos pedidos cancelaram e por quê. 5. Quantos clientes voltaram.\r\n\r\nNo painel do Nosso, esses números ficam na aba de Métricas, com período de hoje, 7 dias ou 30 dias. As telas do carrossel são recriadas, com dados de exemplo. Os relatórios são do plano Completo ou acima.\r\n\r\nManda pro sócio que fecha o mês com você.\r\n\r\n#nosso #gestaoderestaurante #lanchonete #hamburgueria #delivery",
+    "status": "pendente",
+    "aprovado": true
+  },
+  {
+    "id": "j-33",
+    "tipo": "reel",
+    "quando": "2027-01-31T11:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-33-1.mp4"
+    ],
+    "legenda": "Mesa e delivery na mesma tela.\r\n\r\nNo Nosso, pedido de mesa, de entrega e de retirada caem no mesmo painel, e cada cartão mostra de onde veio. Sem pular entre duas telas na hora do pico. A tela do vídeo é recriada, com dados de exemplo.\r\n\r\nDelivery e mesa juntos: planos Completo e Profissional. No Essencial, um canal por vez.\r\n\r\nManda pro dono que atende mesa e delivery ao mesmo tempo.\r\n\r\n#nosso #delivery #comandadigital #restaurante #lanchonete",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-33-capa.jpg"
+  },
+  {
+    "id": "j-34",
+    "tipo": "carrossel",
+    "quando": "2027-01-31T19:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-34-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-34-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-34-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-34-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-34-5.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-34-6.jpg"
+    ],
+    "legenda": "Cardápio em PDF no WhatsApp: 5 problemas pro seu cliente.\r\n\r\nEle baixa e dá zoom, o preço fica velho, ele digita o pedido, pergunta a taxa e o recado se perde na mensagem. O dono de lanchonete em Paulo Afonso sabe como é.\r\n\r\nCom o cardápio do Nosso, o cliente abre um link, vê a foto, escolhe, escreve a observação e manda. A gente monta em 48h úteis e você só paga quando aprovar. A tela do carrossel é recriada, com dados de exemplo.\r\n\r\nManda a foto do seu cardápio no WhatsApp.\r\n\r\n#nosso #pauloafonso #cardapiodigital #lanchonete #delivery",
+    "status": "pendente",
+    "aprovado": true
   }
 ]
