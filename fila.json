@@ -973,5 +973,21 @@
     "legenda": "Cardápio em PDF no WhatsApp: 5 problemas pro seu cliente.\r\n\r\nEle baixa e dá zoom, o preço fica velho, ele digita o pedido, pergunta a taxa e o recado se perde na mensagem. O dono de lanchonete em Paulo Afonso sabe como é.\r\n\r\nCom o cardápio do Nosso, o cliente abre um link, vê a foto, escolhe, escreve a observação e manda. A gente monta em 48h úteis e você só paga quando aprovar. A tela do carrossel é recriada, com dados de exemplo.\r\n\r\nManda a foto do seu cardápio no WhatsApp.\r\n\r\n#nosso #pauloafonso #cardapiodigital #lanchonete #delivery",
     "status": "pendente",
     "aprovado": true
+  },
+  {
+    "id": "j-16",
+    "tipo": "carrossel",
+    "quando": "2027-01-19T19:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-16-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-16-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-16-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-16-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-16-5.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/j-16-6.jpg"
+    ],
+    "legenda": "Mesa esperando o garçom pra pedir? Dá pra fazer em 5 passos.\r\n\r\n1. O cliente encosta o celular na plaquinha (NFC) ou escaneia o QR.\r\n2. O cardápio da mesa abre, ligado à comanda.\r\n3. Ele escolhe e escreve a observação.\r\n4. Envia o pedido.\r\n5. O pedido chega no painel da loja.\r\n\r\nAviso de plano: no Essencial, a loja escolhe um canal por vez, delivery ou mesa. Os dois juntos são do Completo e do Profissional. A tela do slide 4 é recriada, com dados de exemplo.\r\n\r\nManda pro dono que ainda depende do garçom pra anotar tudo.\r\n\r\n#nosso #comandadigital #restaurante #cardapiodigital #lanchonete",
+    "status": "pendente",
+    "aprovado": true
   }
 ]
