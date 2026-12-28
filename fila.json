@@ -177,5 +177,117 @@
     "status": "pendente",
     "aprovado": true,
     "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w53-01-capa.jpg"
+  },
+  {
+    "id": "w01-01",
+    "tipo": "reel",
+    "quando": "2027-01-04T11:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w01-01-1.mp4"
+    ],
+    "legenda": "Cliente diz que não recebeu? Finalize com o código do cliente.\n\nFunciona assim. O pedido de entrega sai com um QR no cupom ou no painel. O cliente vê um código de 4 dígitos na tela de acompanhamento. Seu entregador abre o link do QR, sem app e sem login, digita o código e o pedido vira Finalizado sozinho.\n\nServe pro motoboy da casa, pro mototáxi avulso, pro parente que ajuda no sábado.\n\nVale pra todos os planos (no Essencial, o QR aparece no painel). Pra ligar: Configurações, aba Pedidos.\n\nGostou? Chama no WhatsApp (75) 98838-8629.\n\n(Telas recriadas do sistema.)\n\n#pauloafonso #cardapiodigital #delivery #restaurante #hamburgueria",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w01-01-capa.jpg"
+  },
+  {
+    "id": "w01-02",
+    "tipo": "carrossel",
+    "quando": "2027-01-05T15:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w01-02-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w01-02-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w01-02-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w01-02-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w01-02-5.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w01-02-6.jpg"
+    ],
+    "legenda": "Seu entregador é mototáxi, avulso ou parente? Ele vê o que precisa no celular. Sem app nem login.\n\nO pedido de entrega sai com um QR no cupom ou no painel. O entregador aponta a câmera e abre um link com o endereço, o valor a cobrar e o troco, quando é dinheiro. Se o pedido já foi pago, aparece \"Já pago\".\n\nNo fim, o cliente passa o código de 4 dígitos, o entregador digita e o pedido fecha como Finalizado.\n\nVale pra todos os planos. Pra ligar: Configurações, aba Pedidos.\n\nSalva e mostra pro seu entregador. Dúvida? Chama no WhatsApp (75) 98838-8629.\n\n#pauloafonso #delivery #cardapiodigital #hamburgueria #restaurante",
+    "status": "pendente",
+    "aprovado": true
+  },
+  {
+    "id": "w01-03",
+    "tipo": "reel",
+    "quando": "2027-01-05T19:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w01-03-1.mp4"
+    ],
+    "legenda": "E se o cliente quiser falar com gente?\n\nQuando o cliente pede, a IA do WhatsApp responde \"Vou chamar alguém da equipe pra te responder por aqui\" e te manda o aviso no seu WhatsApp, com o nome, o telefone e o motivo. Aí é com você.\n\nEla também tem limite: não ouve áudio. Quando chega áudio, pede pra mandar por escrito.\n\nDá pra testar agora, na loja de demonstração: manda um oi no (75) 9118-4082. O pedido feito nela não é entregue.\n\nA IA no WhatsApp vem no plano Profissional, R$ 169/mês.\n\n(Conversa e alerta recriados, com dados fictícios.)\n\n#pauloafonso #iaatendimento #whatsappbusiness #cardapiodigital #delivery",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w01-03-capa.jpg"
+  },
+  {
+    "id": "w01-05",
+    "tipo": "carrossel",
+    "quando": "2027-01-07T15:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w01-05-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w01-05-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w01-05-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w01-05-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w01-05-5.jpg"
+    ],
+    "legenda": "Não acredita? Testa antes de pagar.\n\nTodo sistema promete muito. Por isso aqui você testa primeiro.\n\nDá pra testar a IA no WhatsApp agora, na loja de demonstração (plano Profissional, R$ 169/mês): manda um oi no (75) 9118-4082. O pedido feito nela não é entregue.\n\nSua loja, a gente monta em 48h úteis, depois de receber cardápio, logo e taxas por bairro. Você testa e só paga quando aprovar. Sem fidelidade: cancela quando quiser.\n\nDúvida? Fala direto comigo no WhatsApp (75) 98838-8629.\n\n#pauloafonso #cardapiodigital #delivery #restaurante #hamburgueria",
+    "status": "pendente",
+    "aprovado": true
+  },
+  {
+    "id": "w01-06",
+    "tipo": "reel",
+    "quando": "2027-01-07T19:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w01-06-1.mp4"
+    ],
+    "legenda": "Sua foto do prato pode virar vídeo. E você vê antes de ir pro ar.\n\nFunciona assim: você escolhe a foto, a IA do sistema gera um vídeo curto do prato e mostra a prévia. Se gostar, usa. Se não gostar, descarta. Nada vai pro cardápio sozinho.\n\nO primeiro vídeo é grátis. Depois, pacote de 5 por R$ 34,90.\n\nDisponível no plano Profissional (R$ 169/mês). Imagem ilustrativa, gerada por IA. Cardápio de demonstração.\n\nQuer no seu cardápio? Chama no WhatsApp (75) 98838-8629.\n\n#nosso #cardapiodigital #delivery #hamburgueria #pauloafonso",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w01-06-capa.jpg"
+  },
+  {
+    "id": "w01-07",
+    "tipo": "reel",
+    "quando": "2027-01-08T11:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w01-07-1.mp4"
+    ],
+    "legenda": "Encostou o celular na plaquinha, o cardápio da mesa abriu.\n\nSem baixar app. Sem esperar o garçom chegar só pra trazer o cardápio. Quem não tem NFC aponta a câmera pro QR da mesma plaquinha.\n\nCada plaquinha tem o link fixo da sua mesa.\n\nVídeo em animação, só pra mostrar como funciona. Está em todos os planos (no Essencial, se o canal escolhido for mesa).\n\nGostou? Chama no WhatsApp (75) 98838-8629.\n\n#nosso #cardapiodigital #restaurante #comandadigital #pauloafonso",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w01-07-capa.jpg"
+  },
+  {
+    "id": "w01-09",
+    "tipo": "carrossel",
+    "quando": "2027-01-11T15:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w01-09-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w01-09-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w01-09-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w01-09-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w01-09-5.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w01-09-6.jpg"
+    ],
+    "legenda": "De quem é o seu cliente: do app ou seu?\n\nNo app, o pedido chega pela vitrine dele e você paga comissão em cada venda. No seu link com a sua marca, o cliente pede direto, paga por Pix no seu Mercado Pago e chama no seu WhatsApp.\n\n0% de comissão por pedido. A tarifa do Mercado Pago fica à parte.\n\nA gente monta sua loja em 48h úteis. Você aprova e só então paga.\n\nQuer ver como fica com o seu cardápio? Chama no WhatsApp (75) 98838-8629.\n\n#nosso #cardapiodigital #delivery #semcomissao #pauloafonso",
+    "status": "pendente",
+    "aprovado": true
+  },
+  {
+    "id": "w01-10",
+    "tipo": "carrossel",
+    "quando": "2027-01-10T15:00:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w01-10-1.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w01-10-2.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w01-10-3.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w01-10-4.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w01-10-5.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w01-10-6.jpg",
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w01-10-7.jpg"
+    ],
+    "legenda": "Foto de prato que dá fome não precisa de câmera cara. Precisa de 5 regras.\n\n1. Luz de janela, sem flash.\n2. Câmera na altura do prato: lanche alto, de frente. Prato raso, de cima.\n3. Fundo limpo, sem bagunça em volta.\n4. Prato limpo: sem respingo e sem digital na borda.\n5. Chega perto: mostra a comida, não a mesa.\n\nSalva pra usar na próxima foto do cardápio. No Nosso, a foto ganha movimento (foto viva), em todos os planos.\n\nQuer um cardápio com foto que dá fome? Chama no WhatsApp (75) 98838-8629.\n\n#nosso #fotografiadecomida #cardapiodigital #hamburgueria #pauloafonso",
+    "status": "pendente",
+    "aprovado": true
   }
 ]
