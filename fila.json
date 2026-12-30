@@ -26,9 +26,10 @@
       "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w53-04-1.mp4"
     ],
     "legenda": "4 coisas pra revisar no seu cardápio antes de 2027. Leva 5 minutos.\n\n1. Foto escura ou ruim. Foto boa ajuda o cliente a decidir. Marque as piores e refaça perto da janela.\n2. Item que acabou. Tira ou pausa. Cliente que pede e ouve \"acabou\" fica chateado.\n3. Horário de funcionamento. Confere os dias de virada e feriado.\n4. Preço velho. Insumo subiu? Passa item por item.\n\nFaz agora, enquanto a cozinha ainda está calma. Depois da virada o movimento volta e ninguém lembra.\n\nSalva pra fazer hoje.\n\n#nosso #cardapiodigital #lanchonete #donodenegocio #pauloafonso",
-    "status": "pendente",
+    "status": "falhou",
     "aprovado": true,
-    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w53-04-capa.jpg"
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/w53-04-capa.jpg",
+    "erro": "Error validating access token: Session has expired on Tuesday, 29-Dec-26 19:35:15 PST. The current time is Wednesday, 30-Dec-26 06:58:21 PST."
   },
   {
     "id": "w53-05",
