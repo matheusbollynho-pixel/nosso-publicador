@@ -1076,5 +1076,17 @@
     "legenda": "Combo bonito no cardápio nem sempre sobra dinheiro no caixa.\n\nA conta é simples: some o custo de cada item, não só o preço. Depois veja quanto sobra com o desconto.\n\nEXEMPLO: lanche R$ 30 (custa R$ 12), batata R$ 12 (custa R$ 4), lata R$ 6 (custa R$ 3,50). Separado dá R$ 48 e sobram R$ 28,50. No combo a R$ 44 sobram R$ 24,50. O cliente economiza R$ 4 e você precisa vender mais combos pra compensar.\n\nFaça essa conta com os seus números, com o preço de hoje dos insumos. Os valores acima são só um exemplo.\n\nQuer o combo no cardápio digital, com foto? A gente monta, você aprova. WhatsApp (75) 98838-8629.\n\n#lanchonete #hamburgueria #donodelanchonete #pauloafonso #nosso",
     "status": "pendente",
     "aprovado": true
+  },
+  {
+    "id": "fix-o-que-e",
+    "tipo": "reel",
+    "quando": "2027-01-02T08:30:00-03:00",
+    "midia": [
+      "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/fix-o-que-e-1.mp4"
+    ],
+    "legenda": "Seu delivery num link, sem taxa por venda.\n\nO cliente abre o link do seu cardápio, escolhe o lanche e paga no Pix ou no cartão. O dinheiro cai direto na sua conta do Mercado Pago.\nO pedido cai direto na impressora da cozinha.\nE você não paga taxa por venda: 0% de comissão.\n\nManda a foto do seu cardápio no WhatsApp (75) 98838-8629: a gente monta sua loja em 48h úteis e você só paga quando aprovar.\n\nTarifa do Pix/cartão online à parte. Impressão automática a partir do plano Completo. Loja do vídeo: demonstração.\n\n#nosso #cardapiodigital #deliveryproprio #pauloafonso #lanchonete",
+    "status": "pendente",
+    "aprovado": true,
+    "capa": "https://matheusbollynho-pixel.github.io/nosso-publicador/midia/fix-o-que-e-capa.jpg"
   }
 ]
